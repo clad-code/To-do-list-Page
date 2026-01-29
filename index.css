@@ -1,0 +1,48 @@
+#to-do{
+  width: 100%;
+  max-width: 250px;
+  border-radius: 5px;
+  padding: 10px 10px;
+  margin-right: 10px;
+  font-size: 15px;
+  font-family: monospace;
+  font-weight: bold;
+}
+#js-button{
+  border: none;
+  padding: 10px 16px;
+  margin-left: 10px;
+  background-color : #07CC26;
+  border-radius: 3px;
+}
+.container{
+  display: flex;
+  border: 2px solid black;
+  padding: 10px 15px;
+}
+#date-to-do{
+  background-color: #86B38B;
+}
+#display{
+  display: flex;
+  flex-direction: column;
+  
+}
+.display-cont{
+  display: grid;
+  margin-top: 10px;
+  grid-template-columns: 1fr 1fr 70px;
+  max-width: 500px;
+  width: 100%;
+}
+.display-cont p{
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+.display-cont button{
+  background-color: red ;
+  color: yellow;
+  border: none;
+  padding: 10px ,13px;
+  border-radius: 5px;
+}
